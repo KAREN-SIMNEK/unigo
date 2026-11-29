@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="UniGo reúne en un solo lugar las rutas del bus institucional, las alertas del servicio y los viajes compartidos entre estudiantes verificados de la UPB.">
+  <meta name="theme-color" content="#1E3A5F">
+  <title>UniGo · Movilidad universitaria en un solo lugar</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio"><span class="logo-mark sm"><svg class="icon" aria-hidden="true"><use href="#i-bus"></use></svg></span>UniGo</a>
+      <button class="menu-btn icon-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Secciones">
+        <a href="#problema">El problema</a>
+        <a href="#solucion">La solución</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#video">Video</a>
+        <a href="#proyecto">El proyecto</a>
+        <a class="btn btn-primary btn-sm" href="app.html">Probar la aplicación</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Aplicación web progresiva · Campus Laureles</p>
+          <h1>Tu movilidad en la UPB, en un solo lugar</h1>
+          <p class="lead">UniGo reúne las rutas del bus institucional, los avisos de retrasos y un sistema de viajes compartidos entre estudiantes con correo verificado. Para que sepas cómo y a qué hora llegas, sobre todo en la noche.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="app.html">Abrir la aplicación</a>
+            <a class="btn btn-ghost" href="#video"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg> Ver cómo se construyó</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>6</strong> rutas institucionales</li>
+            <li><strong>3</strong> toques máximo a cualquier consulta</li>
+            <li><strong>100 %</strong> cuentas @upb.edu.co</li>
+          </ul>
+        </div>
+        <div class="phone" aria-label="Vista previa de la aplicación">
+          <iframe src="app.html?vista-previa#/inicio" title="Vista previa de la aplicación UniGo" loading="lazy" tabindex="-1"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- El problema -->
+    <section class="section" id="problema">
+      <div class="wrap">
+        <p class="eyebrow dark">El problema</p>
+        <h2 class="section-title">Moverse a la universidad no debería depender de un grupo de WhatsApp</h2>
+        <p class="section-lead">Durante la fase de análisis hablé con estudiantes de jornada nocturna, con estudiantes que van en carro y con el área de transporte. Los tres puntos de dolor que más se repitieron fueron estos:</p>
+        <div class="grid-3">
+          <article class="feature">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg></span>
+            <h3>Información dispersa</h3>
+            <p>Los horarios están en una cartelera, los cambios de parada en un grupo de chat y los retrasos casi nunca se avisan. Cada estudiante arma su propia versión de la información.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg></span>
+            <h3>Esperas en el paradero</h3>
+            <p>Cuando el bus se retrasa por lluvia o tráfico, el estudiante se entera esperando en la portería. A las 9 de la noche, 20 minutos de espera son mucho tiempo.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg></span>
+            <h3>Desconfianza para compartir el carro</h3>
+            <p>Hay estudiantes con cupos libres que no los ofrecen porque no saben con quién se van a encontrar. Y quien necesita el cupo tampoco sabe a quién pedírselo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- La solución -->
+    <section class="section alt" id="solucion">
+      <div class="wrap">
+        <p class="eyebrow dark">La solución</p>
+        <h2 class="section-title">Cuatro servicios en una sola aplicación</h2>
+        <div class="grid-2">
+          <article class="feature row">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-bus"></use></svg></span>
+            <div>
+              <h3>Rutas institucionales</h3>
+              <p>Cada ruta muestra su recorrido parada por parada, la frecuencia y el estado del servicio (a tiempo, retrasada o sin servicio). Se pueden filtrar por jornada diurna o nocturna.</p>
+            </div>
+          </article>
+          <article class="feature row">
+            <span class="feature-icon warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg></span>
+            <div>
+              <h3>Alertas del servicio</h3>
+              <p>El coordinador de transporte publica un retraso o un cambio de parada desde su panel, y el aviso aparece de primero en la pantalla de inicio de todos los estudiantes.</p>
+            </div>
+          </article>
+          <article class="feature row">
+            <span class="feature-icon ok"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+            <div>
+              <h3>Viajes compartidos verificados</h3>
+              <p>Solo pueden entrar personas con correo @upb.edu.co. El conductor publica sus cupos, el pasajero los solicita y el conductor decide a quién acepta. No se muestran teléfonos ni direcciones.</p>
+            </div>
+          </article>
+          <article class="feature row">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+            <div>
+              <h3>Paradas cercanas</h3>
+              <p>Para quien prefiere el transporte público, la aplicación indica las estaciones del Metro y las paradas de bus más cercanas a cada acceso del campus, con el tiempo a pie.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section" id="como-funciona">
+      <div class="wrap">
+        <p class="eyebrow dark">Cómo funciona</p>
+        <h2 class="section-title">De la clase a la casa en tres pasos</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-n">1</span>
+            <h3>Ingresa con tu correo institucional</h3>
+            <p>El registro pide solo cinco datos y valida que el correo termine en @upb.edu.co. Esa validación es la base de la confianza en todo el sistema.</p>
+          </li>
+          <li>
+            <span class="step-n">2</span>
+            <h3>Revisa la alerta y tu próxima salida</h3>
+            <p>El inicio responde primero la pregunta que importa al salir de clase: ¿el bus sale a tiempo? Si hay un retraso, el aviso aparece arriba con la opción de buscar un viaje compartido.</p>
+          </li>
+          <li>
+            <span class="step-n">3</span>
+            <h3>Toma el bus o comparte el viaje</h3>
+            <p>Elige tu ruta o solicita un cupo a un conductor verificado. Antes de enviar la solicitud, la aplicación te muestra la hora y el punto de encuentro para que confirmes.</p>
+          </li>
+        </ol>
+
+        <div class="users">
+          <h3 class="users-title">Pensada para tres tipos de usuario</h3>
+          <div class="grid-3">
+            <div class="user-card"><strong>Estudiante pasajero</strong><span>Consulta rutas y alertas, busca viajes y solicita cupo.</span></div>
+            <div class="user-card"><strong>Estudiante conductor</strong><span>Publica sus viajes y acepta o rechaza solicitudes.</span></div>
+            <div class="user-card"><strong>Coordinador de transporte</strong><span>Publica alertas con la ruta afectada y su vigencia.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section class="section alt" id="video">
+      <div class="wrap narrow">
+        <p class="eyebrow dark">Video de demostración</p>
+        <h2 class="section-title">Así construí UniGo</h2>
+        <p class="section-lead">En el video muestro cómo pasé del prototipo de Figma al código: la estructura de carpetas, los estilos con los mismos tokens del UI Kit, la lógica en JavaScript y la publicación en el hosting.</p>
+        <div class="video-box" id="video-box"></div>
+      </div>
+    </section>
+
+    <!-- El proyecto -->
+    <section class="section" id="proyecto">
+      <div class="wrap">
+        <p class="eyebrow dark">Sobre el proyecto</p>
+        <h2 class="section-title">Del wireframe al sitio publicado</h2>
+        <div class="grid-2 project">
+          <div>
+            <p>UniGo es un proyecto académico que desarrollé a lo largo del curso. Empezó con la investigación de usuarios y los requisitos, siguió con el inventario de contenidos y los wireframes en Figma, y en esta etapa se convirtió en un sitio web funcional.</p>
+            <p>La aplicación está escrita con HTML5, CSS3 y JavaScript, sin plantillas ni frameworks. Funciona en el celular y en el computador: en pantallas pequeñas la navegación va en una barra inferior y en pantallas grandes pasa a un menú lateral.</p>
+            <a class="btn btn-secondary" id="link-figma" href="#" target="_blank" rel="noopener">Ver el prototipo en Figma</a>
+          </div>
+          <dl class="facts">
+            <div><dt>Autora</dt><dd id="dato-autora"></dd></div>
+            <div><dt>Curso</dt><dd id="dato-curso"></dd></div>
+            <div><dt>Institución</dt><dd id="dato-universidad"></dd></div>
+            <div><dt>Tecnologías</dt><dd>HTML5 · CSS3 · JavaScript · Figma</dd></div>
+            <div><dt>Datos</dt><dd>Información de ejemplo guardada en el navegador</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <h2>Pruébala desde tu celular</h2>
+        <p>Ingresa con cualquier correo @upb.edu.co y cualquier contraseña. Puedes recorrer el flujo de pasajero, el de conductor y el panel del coordinador.</p>
+        <a class="btn btn-light" href="app.html">Abrir la aplicación</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>UniGo</strong> · Proyecto académico, <span id="pie-anio"></span>.</p>
+      <p class="disclaimer">Este sitio es un ejercicio de clase. No está afiliado a la Universidad Pontificia Bolivariana ni a su área de transporte; las rutas, horarios y personas que aparecen son datos de ejemplo.</p>
+    </div>
+  </footer>
+
+  <script src="js/icons.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>
