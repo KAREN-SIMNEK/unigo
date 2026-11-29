@@ -45,9 +45,22 @@ function urlParaInsertar(url) {
   return null;
 }
 
+const esVideoPropio = url => /\.(mp4|webm)(\?.*)?$/i.test(url);
+
+function reproductorPropio(url, portada) {
+  const tipo = url.toLowerCase().includes(".webm") ? "video/webm" : "video/mp4";
+  const poster = portada ? ` poster="${encodeURI(portada)}"` : "";
+  return `<video controls playsinline preload="metadata" loading="lazy" width="1920" height="1080"${poster} aria-label="Video: así construí UniGo">
+    <source src="${encodeURI(url)}" type="${tipo}">
+    <a href="${encodeURI(url)}">Descargar el video</a>
+  </video>`;
+}
+
 const caja = document.getElementById("video-box");
 const fuente = urlParaInsertar(UNIGO_CONFIG.videoUrl);
-if (fuente) {
+if (esVideoPropio(UNIGO_CONFIG.videoUrl)) {
+  caja.innerHTML = reproductorPropio(UNIGO_CONFIG.videoUrl, UNIGO_CONFIG.videoPortada);
+} else if (fuente) {
   caja.innerHTML = `<iframe src="${fuente}" title="Video: así construí UniGo" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>`;
 } else if (UNIGO_CONFIG.videoUrl) {
   // Enlace que no se puede insertar (por ejemplo, un enlace corto de OneDrive): se muestra un botón
