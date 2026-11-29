@@ -27,10 +27,8 @@ unigo/
 
 ## Cómo probarlo
 
-Abre `index.html` en el navegador. Para entrar a la aplicación usa cualquier correo que termine en `@upb.edu.co` y cualquier contraseña. Los datos se guardan en el navegador; desde Perfil se pueden restablecer.
+Sitio publicado: https://karen-simnek.github.io/unigo/
 
-## Agregar el video
-
-En `js/config.js`, pega en `videoUrl` el código para insertar de OneDrive o la URL de YouTube o Google Drive.
+También puedes abrir `index.html` en el navegador. Para entrar a la aplicación usa cualquier correo que termine en `@upb.edu.co` y cualquier contraseña. Los datos se guardan en el navegador; desde Perfil se pueden restablecer.
 
 Este sitio es un ejercicio de clase y no está afiliado a la Universidad Pontificia Bolivariana. Los datos son de ejemplo.
