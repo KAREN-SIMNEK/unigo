@@ -748,6 +748,7 @@ PANTALLAS.perfil = () => {
       <button class="btn btn-text btn-block muted" data-accion="restablecer">${icono("refresh")}Restablecer datos de ejemplo</button>
       <button class="btn btn-danger btn-block" data-accion="salir">${icono("logout")}Cerrar sesión</button>
       <a class="btn btn-text btn-block" href="index.html">${icono("info")}Página del proyecto</a>
+      <p class="version">UniGo v${VERSION}</p>
     </div>
   </section>`;
 };

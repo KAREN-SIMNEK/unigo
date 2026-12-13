@@ -3,6 +3,8 @@
   En esta versión la información vive en el navegador (localStorage).
   En la siguiente fase estos mismos objetos los entregará el servicio web (API).
 */
+const VERSION = "1.1";
+
 const DATOS_INICIALES = {
   rutas: [
     {
