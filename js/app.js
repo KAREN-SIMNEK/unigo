@@ -929,6 +929,12 @@ function pintar() {
   const seccion = { inicio: "inicio", alertas: "inicio", rutas: "rutas", ruta: "rutas", paradas: "rutas",
     viajes: "viajes", viaje: "viajes", enviada: "viajes", publicar: "viajes", "mis-viajes": "viajes",
     perfil: "perfil", admin: "perfil" }[pantalla];
+  // Contador en la pestaña Viajes: solicitudes que esperan respuesta del conductor
+  const pendientes = estado.solicitudesRecibidas.filter(s => s.estado === "Pendiente").length;
+  const tabViajes = $('[data-tab="viajes"]');
+  $(".nav-badge", tabViajes)?.remove();
+  if (pendientes && estado.usuario) tabViajes.insertAdjacentHTML("beforeend", `<i class="nav-badge" aria-label="${pendientes} solicitudes pendientes">${pendientes}</i>`);
+
   $$("[data-tab]").forEach(t => {
     const activa = t.dataset.tab === seccion;
     t.classList.toggle("active", activa);
