@@ -37,6 +37,9 @@ function aplicarTema() {
 }
 aplicarTema();
 
+/* Cuenta las navegaciones dentro de la app para que «Volver» no saque del sitio */
+let navegacionesInternas = 0;
+
 function guardar() {
   if (VISTA_PREVIA) return;
   try { localStorage.setItem(CLAVE, JSON.stringify(estado)); } catch (e) { /* sin almacenamiento */ }
@@ -856,7 +859,7 @@ document.addEventListener("click", e => {
   if (!b) return;
   const accion = b.dataset.accion;
 
-  if (accion === "volver") { history.length > 1 ? history.back() : ir("inicio"); }
+  if (accion === "volver") { navegacionesInternas > 0 ? history.back() : ir("inicio"); }
   if (accion === "favorita") {
     estado.usuario.rutaFavorita = b.dataset.id;
     guardar();
@@ -952,5 +955,5 @@ function pintar() {
   if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
 }
 
-window.addEventListener("hashchange", pintar);
+window.addEventListener("hashchange", () => { navegacionesInternas++; pintar(); });
 pintar();
