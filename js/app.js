@@ -26,14 +26,25 @@ function cargarEstado() {
 
 let estado = cargarEstado();
 
+/* Modo noche (v1.1): usa la preferencia guardada o la del sistema */
+function aplicarTema() {
+  const oscuroSistema = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+  const tema = estado.tema || (oscuroSistema ? "oscuro" : "claro");
+  document.documentElement.dataset.tema = tema;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = tema === "oscuro" ? "#0E1726" : "#1E3A5F";
+  return tema;
+}
+aplicarTema();
+
 function guardar() {
   if (VISTA_PREVIA) return;
   try { localStorage.setItem(CLAVE, JSON.stringify(estado)); } catch (e) { /* sin almacenamiento */ }
 }
 
 function restablecer() {
-  const usuario = estado.usuario;
-  estado = { ...copia(DATOS_INICIALES), usuario };
+  const { usuario, tema } = estado;
+  estado = { ...copia(DATOS_INICIALES), usuario, tema };
   guardar();
 }
 
@@ -718,12 +729,25 @@ PANTALLAS.perfil = () => {
         <li>${icono("bus")}<div><p class="muted small">Ruta favorita</p><p>${esc(fav.nombre)} · ${esc(fav.destino)}</p></div></li>
         <li>${icono("clock")}<div><p class="muted small">Jornada</p><p>${esc(u.jornada)}</p></div></li>
       </ul>
+      <div class="card switch-row">
+        <div><p class="strong">Modo noche</p><p class="muted small">Colores oscuros para usar la app de noche sin encandilarse</p></div>
+        <label class="switch"><input type="checkbox" id="tema-oscuro" ${document.documentElement.dataset.tema === "oscuro" ? "checked" : ""} aria-label="Modo noche"><span></span></label>
+      </div>
       <button class="btn btn-secondary btn-block" data-accion="editar-perfil">Editar perfil</button>
       <a class="btn btn-text btn-block" href="#/admin">${icono("speaker")}Ver panel del coordinador (demo)</a>
       <button class="btn btn-text btn-block muted" data-accion="restablecer">${icono("refresh")}Restablecer datos de ejemplo</button>
       <button class="btn btn-danger btn-block" data-accion="salir">${icono("logout")}Cerrar sesión</button>
     </div>
   </section>`;
+};
+
+PANTALLAS.perfil.alMontar = () => {
+  $("#tema-oscuro").addEventListener("change", e => {
+    estado.tema = e.target.checked ? "oscuro" : "claro";
+    guardar();
+    aplicarTema();
+    aviso(e.target.checked ? "Modo noche activado" : "Modo noche desactivado");
+  });
 };
 
 /* W-13 Publicar alerta (coordinador) */
