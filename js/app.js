@@ -744,6 +744,7 @@ PANTALLAS.perfil = () => {
       <a class="btn btn-text btn-block" href="#/admin">${icono("speaker")}Ver panel del coordinador (demo)</a>
       <button class="btn btn-text btn-block muted" data-accion="restablecer">${icono("refresh")}Restablecer datos de ejemplo</button>
       <button class="btn btn-danger btn-block" data-accion="salir">${icono("logout")}Cerrar sesión</button>
+      <a class="btn btn-text btn-block" href="index.html">${icono("info")}Página del proyecto</a>
     </div>
   </section>`;
 };
