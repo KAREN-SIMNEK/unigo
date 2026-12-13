@@ -295,6 +295,10 @@ body.sin-nav .toast { bottom: 24px; }
 .switch input:checked + span::after { transform: translateX(20px); }
 .switch input:focus-visible + span { box-shadow: var(--focus); }
 
+/* Ruta favorita y versión */
+.fav-btn { margin-left: auto; color: var(--color-neutral-600); }
+.fav-btn[aria-pressed="true"] { color: #F59E0B; }
+.fav-btn[aria-pressed="true"] .icon { fill: #F59E0B; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }

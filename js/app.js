@@ -96,10 +96,11 @@ function verificado(texto = "Verificado UPB") {
   return `<span class="badge badge-ok badge-soft">${icono("shield")}${esc(texto)}</span>`;
 }
 
-function barraSuperior(titulo, volver = true) {
+function barraSuperior(titulo, volver = true, extra = "") {
   return `<header class="topbar">
     ${volver ? `<button class="icon-btn" data-accion="volver" aria-label="Volver">${icono("back")}</button>` : ""}
     <h1 class="topbar-title">${esc(titulo)}</h1>
+    ${extra}
   </header>`;
 }
 
@@ -415,9 +416,12 @@ PANTALLAS.rutas.alMontar = () => {
 PANTALLAS.ruta = (id) => {
   const r = estado.rutas.find(x => x.id === id) || estado.rutas[0];
   const alerta = estado.alertas.find(a => a.activa && a.ruta === r.id);
+  const esFavorita = estado.usuario?.rutaFavorita === r.id;
+  const estrella = `<button class="icon-btn fav-btn" data-accion="favorita" data-id="${r.id}" aria-pressed="${esFavorita}"
+      aria-label="${esFavorita ? "Ruta favorita" : "Marcar como ruta favorita"}" title="${esFavorita ? "Es tu ruta favorita" : "Marcar como favorita"}">${icono("star")}</button>`;
   return `
   <section class="screen">
-    ${barraSuperior(r.nombre)}
+    ${barraSuperior(r.nombre, true, estrella)}
     <div class="content stack">
       ${alerta ? `<article class="alert-banner" role="status">${icono("alert", "alert-icon")}<div><p class="alert-title">${esc(alerta.titulo)}</p><p class="alert-meta">Vigente hasta las ${esc(alerta.vigente || "—")}</p></div></article>` : ""}
       <article class="card">
@@ -849,6 +853,13 @@ document.addEventListener("click", e => {
   const accion = b.dataset.accion;
 
   if (accion === "volver") { history.length > 1 ? history.back() : ir("inicio"); }
+  if (accion === "favorita") {
+    estado.usuario.rutaFavorita = b.dataset.id;
+    guardar();
+    const r = estado.rutas.find(x => x.id === b.dataset.id);
+    aviso(`${r.nombre} quedó como tu ruta favorita`);
+    pintar();
+  }
   if (accion === "ver-clave") {
     const input = $("#clave");
     const ver = input.type === "password";
