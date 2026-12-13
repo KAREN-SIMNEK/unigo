@@ -12,7 +12,7 @@ const UNIGO_CONFIG = {
   videoUrl: "video/UniGo_Actividad4.mp4",
   videoPortada: "video/portada.jpg",
   figmaPrototipo: "https://www.figma.com/proto/qH3LrGTz1X2Vj7c9zc3B8Y/UniGo?page-id=2%3A2&node-id=15-734&starting-point-node-id=15%3A734",
-  tableroKanban: "https://github.com/KAREN-SIMNEK/unigo/projects",
+  tableroKanban: "https://github.com/users/KAREN-SIMNEK/projects/1",
   registroErrores: "https://github.com/KAREN-SIMNEK/unigo/issues?q=is%3Aissue",
   autora: "Karen Steffany Ortegón Alemán",
   curso: "Electiva I - Diseño de aplicaciones web I",
