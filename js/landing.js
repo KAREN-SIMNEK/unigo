@@ -22,6 +22,8 @@ document.getElementById("dato-curso").textContent = UNIGO_CONFIG.curso;
 document.getElementById("dato-universidad").textContent = UNIGO_CONFIG.universidad;
 document.getElementById("pie-anio").textContent = UNIGO_CONFIG.anio;
 document.getElementById("link-figma").href = UNIGO_CONFIG.figmaPrototipo;
+if (UNIGO_CONFIG.tableroKanban) document.getElementById("link-tablero").href = UNIGO_CONFIG.tableroKanban;
+if (UNIGO_CONFIG.registroErrores) document.getElementById("link-issues").href = UNIGO_CONFIG.registroErrores;
 
 // Video: acepta enlaces de YouTube, Google Drive u OneDrive (código o enlace de "Insertar")
 function urlParaInsertar(url) {

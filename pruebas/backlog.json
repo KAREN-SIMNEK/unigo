@@ -1,0 +1,431 @@
+{
+  "columnas": [
+    "Backlog",
+    "Por hacer (máx. 3)",
+    "En progreso (máx. 2)",
+    "En pruebas (máx. 2)",
+    "Hecho"
+  ],
+  "etiquetas": [
+    {
+      "nombre": "historia-de-usuario",
+      "color": "1D4ED8",
+      "descripcion": "Funcionalidad vista desde el usuario final"
+    },
+    {
+      "nombre": "error",
+      "color": "B91C1C",
+      "descripcion": "Algo que no funciona como debería"
+    },
+    {
+      "nombre": "prueba",
+      "color": "0B7A5A",
+      "descripcion": "Pruebas con usuarios o automatizadas"
+    },
+    {
+      "nombre": "prioridad-alta",
+      "color": "78350F",
+      "descripcion": ""
+    },
+    {
+      "nombre": "prioridad-media",
+      "color": "F59E0B",
+      "descripcion": ""
+    },
+    {
+      "nombre": "prioridad-baja",
+      "color": "E5E7EB",
+      "descripcion": ""
+    },
+    {
+      "nombre": "v1.0",
+      "color": "4B5563",
+      "descripcion": "Entregado en la versión 1.0"
+    },
+    {
+      "nombre": "v1.1",
+      "color": "1E3A5F",
+      "descripcion": "Sprint de mejoras de la versión 1.1"
+    }
+  ],
+  "items": [
+    {
+      "id": "HU-01",
+      "tipo": "historia-de-usuario",
+      "prioridad": "alta",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 3,
+      "titulo": "Iniciar sesión con correo institucional",
+      "historia": "Como estudiante de la UPB, quiero iniciar sesión con mi correo institucional para que solo la comunidad universitaria use la aplicación.",
+      "criterios": [
+        "Si el correo no termina en @upb.edu.co, se muestra «Usa tu correo institucional @upb.edu.co» debajo del campo.",
+        "Con correo válido y contraseña, se llega al inicio en menos de 2 segundos.",
+        "La contraseña se puede mostrar u ocultar."
+      ]
+    },
+    {
+      "id": "HU-02",
+      "tipo": "historia-de-usuario",
+      "prioridad": "alta",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 3,
+      "titulo": "Crear una cuenta como pasajero o conductor",
+      "historia": "Como estudiante nuevo, quiero registrarme indicando si soy pasajero o conductor para ver las funciones que me corresponden.",
+      "criterios": [
+        "El formulario pide solo nombre, correo, programa, rol y contraseña.",
+        "Las reglas de la contraseña se marcan mientras se escribe.",
+        "El botón «Crear cuenta» se habilita solo cuando todo es válido."
+      ]
+    },
+    {
+      "id": "HU-03",
+      "tipo": "historia-de-usuario",
+      "prioridad": "alta",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 3,
+      "titulo": "Consultar rutas y filtrar por jornada",
+      "historia": "Como estudiante de jornada nocturna, quiero filtrar las rutas por jornada para encontrar mi bus en menos de 3 toques.",
+      "criterios": [
+        "Los filtros Todas, Diurna y Nocturna actualizan la lista.",
+        "El texto «Mostrando N rutas» confirma el filtro aplicado.",
+        "El buscador encuentra rutas por barrio, estación o parada."
+      ]
+    },
+    {
+      "id": "HU-04",
+      "tipo": "historia-de-usuario",
+      "prioridad": "alta",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 2,
+      "titulo": "Ver las alertas del servicio en el inicio",
+      "historia": "Como estudiante, quiero ver primero las alertas de retraso al abrir la aplicación para decidir a tiempo cómo me voy.",
+      "criterios": [
+        "La alerta activa aparece arriba del inicio con ícono, texto y hora.",
+        "La campana muestra cuántas alertas activas hay.",
+        "El centro de alertas separa activas y recientes."
+      ]
+    },
+    {
+      "id": "HU-05",
+      "tipo": "historia-de-usuario",
+      "prioridad": "media",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 2,
+      "titulo": "Ver el recorrido y los horarios de una ruta",
+      "historia": "Como pasajero, quiero ver las paradas y la hora estimada de cada una para saber dónde y cuándo tomar el bus.",
+      "criterios": [
+        "Las paradas se muestran como una línea de tiempo con su hora.",
+        "Si la ruta tiene una alerta, aparece arriba del recorrido."
+      ]
+    },
+    {
+      "id": "HU-06",
+      "tipo": "historia-de-usuario",
+      "prioridad": "alta",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 5,
+      "titulo": "Buscar un viaje compartido y solicitar cupo",
+      "historia": "Como pasajera, quiero solicitar cupo a un conductor verificado para tener una alternativa segura cuando el bus se retrasa.",
+      "criterios": [
+        "Cada viaje muestra conductor verificado, hora, cupos y aporte.",
+        "Antes de enviar, una ventana pide confirmar hora y punto de encuentro.",
+        "No se puede enviar dos veces la misma solicitud."
+      ]
+    },
+    {
+      "id": "HU-07",
+      "tipo": "historia-de-usuario",
+      "prioridad": "media",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 3,
+      "titulo": "Publicar un viaje como conductor",
+      "historia": "Como conductor, quiero publicar mis cupos libres para compartir el viaje con estudiantes de la universidad.",
+      "criterios": [
+        "Los cupos solo se pueden elegir entre 1 y 4.",
+        "El viaje publicado aparece en «Mis viajes»."
+      ]
+    },
+    {
+      "id": "HU-08",
+      "tipo": "historia-de-usuario",
+      "prioridad": "media",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 2,
+      "titulo": "Aceptar o rechazar solicitudes",
+      "historia": "Como conductor, quiero decidir a quién llevo para sentirme seguro al compartir mi carro.",
+      "criterios": [
+        "Cada solicitud muestra nombre, programa e insignia de verificado.",
+        "Aceptar o rechazar cambia el estado y muestra un mensaje de confirmación."
+      ]
+    },
+    {
+      "id": "HU-09",
+      "tipo": "historia-de-usuario",
+      "prioridad": "alta",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 3,
+      "titulo": "Publicar alertas como coordinador de transporte",
+      "historia": "Como coordinador de transporte, quiero publicar un retraso con su ruta y vigencia para que todos los estudiantes se enteren de inmediato.",
+      "criterios": [
+        "El mensaje tiene máximo 90 caracteres y una vista previa.",
+        "Al publicar, la alerta aparece de primera en el inicio."
+      ]
+    },
+    {
+      "id": "HU-10",
+      "tipo": "historia-de-usuario",
+      "prioridad": "baja",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "puntos": 1,
+      "titulo": "Consultar paradas de transporte público cercanas",
+      "historia": "Como estudiante, quiero ver las estaciones y paradas cercanas al campus para elegir otra opción de transporte.",
+      "criterios": [
+        "Cada parada muestra acceso, tipo de transporte y minutos a pie."
+      ]
+    },
+    {
+      "id": "HU-11",
+      "tipo": "historia-de-usuario",
+      "prioridad": "alta",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "puntos": 3,
+      "titulo": "Modo noche",
+      "historia": "Como estudiante de jornada nocturna, quiero usar la aplicación con colores oscuros para no encandilarme cuando la consulto de noche en la calle.",
+      "criterios": [
+        "Se activa desde Perfil con un interruptor.",
+        "Si no se ha elegido, sigue la configuración del celular.",
+        "La elección se conserva al cerrar y volver a abrir.",
+        "El texto mantiene un contraste mínimo de 4.5:1."
+      ]
+    },
+    {
+      "id": "HU-12",
+      "tipo": "historia-de-usuario",
+      "prioridad": "media",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "puntos": 2,
+      "titulo": "Marcar una ruta como favorita",
+      "historia": "Como pasajero, quiero marcar la ruta que uso todos los días para ver su próxima salida apenas abro la aplicación.",
+      "criterios": [
+        "El detalle de la ruta tiene una estrella para marcarla.",
+        "La ruta favorita aparece en «Tu próxima salida» y en Perfil."
+      ]
+    },
+    {
+      "id": "HU-13",
+      "tipo": "historia-de-usuario",
+      "prioridad": "media",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "puntos": 1,
+      "titulo": "Cómo llegar a pie a una parada cercana",
+      "historia": "Como estudiante, quiero abrir la ruta a pie hasta la parada para no perderme saliendo del campus.",
+      "criterios": [
+        "Cada parada tiene el enlace «Cómo llegar».",
+        "El enlace abre Google Maps con el modo caminando."
+      ]
+    },
+    {
+      "id": "HU-14",
+      "tipo": "historia-de-usuario",
+      "prioridad": "baja",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "puntos": 1,
+      "titulo": "Aviso de solicitudes pendientes en la pestaña Viajes",
+      "historia": "Como conductor, quiero ver desde cualquier pantalla cuántas solicitudes esperan mi respuesta para no dejar a nadie esperando.",
+      "criterios": [
+        "La pestaña Viajes muestra un número cuando hay solicitudes pendientes.",
+        "El número desaparece cuando se responden todas."
+      ]
+    },
+    {
+      "id": "HU-15",
+      "tipo": "historia-de-usuario",
+      "prioridad": "alta",
+      "version": "",
+      "estado": "Backlog",
+      "puntos": 8,
+      "titulo": "Datos reales desde un servicio web (API)",
+      "historia": "Como coordinador, quiero que las alertas que publico lleguen al celular de todos los estudiantes para que el aviso sirva de verdad.",
+      "criterios": [
+        "Rutas, alertas, viajes y solicitudes se leen de un servicio web.",
+        "Una alerta publicada aparece en otros dispositivos."
+      ]
+    },
+    {
+      "id": "HU-16",
+      "tipo": "historia-de-usuario",
+      "prioridad": "media",
+      "version": "",
+      "estado": "Backlog",
+      "puntos": 5,
+      "titulo": "Notificaciones de alertas",
+      "historia": "Como estudiante, quiero recibir una notificación cuando mi ruta se retrase para enterarme sin abrir la aplicación.",
+      "criterios": [
+        "Solo se notifica sobre la ruta favorita.",
+        "Se puede desactivar desde Perfil."
+      ]
+    },
+    {
+      "id": "HU-17",
+      "tipo": "historia-de-usuario",
+      "prioridad": "baja",
+      "version": "",
+      "estado": "Backlog",
+      "puntos": 3,
+      "titulo": "Recuperar la contraseña",
+      "historia": "Como estudiante, quiero recuperar mi contraseña con mi correo institucional para no perder el acceso.",
+      "criterios": [
+        "Se envía un enlace al correo @upb.edu.co registrado."
+      ]
+    },
+    {
+      "id": "HU-18",
+      "tipo": "historia-de-usuario",
+      "prioridad": "baja",
+      "version": "",
+      "estado": "Backlog",
+      "puntos": 3,
+      "titulo": "Calificar un viaje compartido",
+      "historia": "Como pasajera, quiero calificar el viaje al terminar para que la comunidad sepa qué conductores son confiables.",
+      "criterios": [
+        "La calificación va de 1 a 5 y es opcional."
+      ]
+    },
+    {
+      "id": "BUG-01",
+      "tipo": "error",
+      "prioridad": "alta",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "titulo": "La ventana de confirmación quedaba abierta al cambiar de pantalla",
+      "historia": "Pasos: abrir un viaje, tocar «Solicitar cupo» y cambiar de pantalla con el botón atrás. Resultado: la ventana seguía encima de la nueva pantalla. Esperado: la ventana se cierra.",
+      "criterios": [
+        "Corregido: al cambiar de pantalla se cierra cualquier ventana abierta."
+      ]
+    },
+    {
+      "id": "BUG-02",
+      "tipo": "error",
+      "prioridad": "media",
+      "version": "v1.0",
+      "estado": "Hecho",
+      "titulo": "El encabezado fijo tapaba el título de las secciones de la página del proyecto",
+      "historia": "Pasos: tocar «Video» en el menú. Resultado: el título de la sección quedaba debajo del encabezado. Esperado: el título se ve completo.",
+      "criterios": [
+        "Corregido con un margen de desplazamiento igual a la altura del encabezado."
+      ]
+    },
+    {
+      "id": "BUG-03",
+      "tipo": "error",
+      "prioridad": "media",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "titulo": "Desde el celular no había forma de volver a la página del proyecto",
+      "historia": "Pasos: entrar a la aplicación desde el celular. Resultado: el enlace a la página del proyecto solo existía en el menú lateral de escritorio. Esperado: poder volver desde el celular.",
+      "criterios": [
+        "Corregido: enlace «Página del proyecto» en Perfil."
+      ]
+    },
+    {
+      "id": "BUG-04",
+      "tipo": "error",
+      "prioridad": "media",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "titulo": "«Volver» sacaba del sitio al entrar directo a una pantalla",
+      "historia": "Pasos: abrir desde otro sitio un enlace directo a una ruta y tocar la flecha de volver. Resultado: el navegador regresaba al sitio anterior. Esperado: ir al inicio de UniGo.",
+      "criterios": [
+        "Corregido: si no hay navegación previa dentro de la app, «Volver» lleva al inicio."
+      ]
+    },
+    {
+      "id": "BUG-05",
+      "tipo": "error",
+      "prioridad": "baja",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "titulo": "Sin JavaScript, el enlace a Figma y los datos del proyecto quedaban vacíos",
+      "historia": "Pasos: abrir la página del proyecto con un lector que no ejecuta JavaScript. Resultado: el botón de Figma apuntaba a «#» y autora, curso e institución aparecían vacíos. Esperado: la información se ve siempre.",
+      "criterios": [
+        "Corregido: los valores están escritos en el HTML y JavaScript solo los actualiza."
+      ]
+    },
+    {
+      "id": "BUG-06",
+      "tipo": "error",
+      "prioridad": "media",
+      "version": "",
+      "estado": "Backlog",
+      "titulo": "La estrella de ruta favorita cambia de color pero no se rellena",
+      "historia": "Pasos: marcar una ruta como favorita. Resultado: la estrella queda naranja pero solo con borde. Esperado: estrella rellena para que el estado se entienda sin depender del color.",
+      "criterios": [
+        "La estrella marcada se ve rellena y lleva el texto «Favorita» (hallazgo de la prueba con usuarios)."
+      ]
+    },
+    {
+      "id": "PRU-01",
+      "tipo": "prueba",
+      "prioridad": "alta",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "titulo": "Pruebas automatizadas de los flujos principales",
+      "historia": "Suite de 17 pruebas con Playwright que recorre los flujos de pasajero, conductor y coordinador (carpeta pruebas/).",
+      "criterios": [
+        "17 de 17 pruebas aprobadas antes de publicar la v1.1."
+      ]
+    },
+    {
+      "id": "PRU-02",
+      "tipo": "prueba",
+      "prioridad": "alta",
+      "version": "v1.1",
+      "estado": "Hecho",
+      "titulo": "Ronda de pruebas con usuarios de la versión 1.1",
+      "historia": "Pruebas moderadas con 3 personas del perfil objetivo, 5 tareas y cuestionario SUS.",
+      "criterios": [
+        "3 participantes, 5 tareas, SUS promedio 81,7.",
+        "Hallazgos registrados como BUG-06 (prioridad media), MEJ-01 y MEJ-02."
+      ]
+    },
+    {
+      "id": "MEJ-01",
+      "tipo": "prueba",
+      "prioridad": "media",
+      "version": "",
+      "estado": "Backlog",
+      "titulo": "Escribir «Favorita» junto a la estrella del detalle de ruta",
+      "historia": "Hallazgo de PRU-02: P3 no asoció la estrella con marcar la ruta como favorita.",
+      "criterios": [
+        "El botón muestra ícono y texto.",
+        "Se valida en la siguiente ronda de pruebas."
+      ]
+    },
+    {
+      "id": "MEJ-02",
+      "tipo": "prueba",
+      "prioridad": "baja",
+      "version": "",
+      "estado": "Backlog",
+      "titulo": "Aclarar junto al valor que el aporte se paga en persona",
+      "historia": "Hallazgo de PRU-02: P2 preguntó si el aporte del viaje se pagaba dentro de la aplicación.",
+      "criterios": [
+        "El texto «se paga en persona al conductor» aparece junto al valor del aporte en la tarjeta y en el detalle."
+      ]
+    }
+  ]
+}
