@@ -95,9 +95,9 @@ const DATOS_INICIALES = {
   ],
 
   paradasCercanas: [
-    { n: 1, nombre: "Estación Estadio (Metro, línea B)", acceso: "Acceso calle 70", tipo: "Metro", minutos: 9 },
-    { n: 2, nombre: "Parada Circular 1", acceso: "Acceso Cra. 73", tipo: "Buses urbanos", minutos: 4 },
-    { n: 3, nombre: "Estación Floresta (Metro, línea B)", acceso: "Portería sur", tipo: "Metro", minutos: 12 }
+    { n: 1, nombre: "Estación Estadio (Metro, línea B)", acceso: "Acceso calle 70", tipo: "Metro", minutos: 9, mapa: "Estación Estadio, Metro de Medellín" },
+    { n: 2, nombre: "Parada Circular 1", acceso: "Acceso Cra. 73", tipo: "Buses urbanos", minutos: 4, mapa: "Circular 1 con Carrera 73, Laureles, Medellín" },
+    { n: 3, nombre: "Estación Floresta (Metro, línea B)", acceso: "Portería sur", tipo: "Metro", minutos: 12, mapa: "Estación Floresta, Metro de Medellín" }
   ],
 
   // Solicitudes que recibe el usuario cuando actúa como conductor

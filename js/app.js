@@ -464,9 +464,12 @@ PANTALLAS.paradas = () => `
         <article class="card stop-card">
           <span class="stop-n">${p.n}</span>
           <div class="grow"><p class="strong">${esc(p.nombre)}</p><p class="muted small">${esc(p.acceso)} · ${esc(p.tipo)}</p></div>
-          <span class="walk">${icono("walk")}${p.minutos} min</span>
+          <div class="stop-actions">
+            <span class="walk">${icono("walk")}${p.minutos} min</span>
+            <a class="link-strong small" href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=${encodeURIComponent(p.mapa || p.nombre)}" target="_blank" rel="noopener">Cómo llegar ${icono("external")}<span class="sr-only"> (abre Google Maps)</span></a>
+          </div>
         </article>`).join("")}
-      <p class="muted small">Tiempos estimados a pie desde cada acceso. Datos de ejemplo para el prototipo.</p>
+      <p class="muted small">Tiempos estimados a pie desde cada acceso. «Cómo llegar» abre la ruta caminando en Google Maps.</p>
     </div>
   </section>`;
 
